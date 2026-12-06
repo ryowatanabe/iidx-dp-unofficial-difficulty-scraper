@@ -474,7 +474,7 @@ song_id,name,difficulty,level,unofficial_diff,version
 10043-9-0,Rise'n Beauty,LEGGENDARIA,12,12.4,10
 10044-5-0,scherzo,HYPER,8,7.0,10
 10045-5-1,SCORE (CH),HYPER,8,7.5,10
-10045-7-1,SCORE (CH),ANOTHER,10,9.6,10
+10045-7-1,SCORE (CH),ANOTHER,10,10.0,10
 10046-5-0,Shakin' 31,HYPER,7,9.3,10
 10047-5-0,SHOOTING STAR,HYPER,9,9.3,10
 10047-7-0,SHOOTING STAR,ANOTHER,11,11.0,10
@@ -856,7 +856,7 @@ song_id,name,difficulty,level,unofficial_diff,version
 14050-7-0,シティ・エンジェル,ANOTHER,10,10.7,14
 14051-5-0,零 - ZERO -,HYPER,8,8.5,14
 14051-7-0,零 - ZERO -,ANOTHER,10,10.2,14
-14051-9-0,零 - ZERO -,LEGGENDARIA,11,11.6,14
+14051-9-0,零 - ZERO -,LEGGENDARIA,11,11.8,14
 14052-5-0,電人、暁に斃れる。,HYPER,10,10.2,14
 14052-7-0,電人、暁に斃れる。,ANOTHER,12,12.3,14
 14053-5-0,花吹雪 ～ IIDX LIMITED ～,HYPER,7,7.0,14
@@ -1614,7 +1614,7 @@ song_id,name,difficulty,level,unofficial_diff,version
 20040-5-0,S!ck,HYPER,9,9.0,20
 20040-7-0,S!ck,ANOTHER,11,11.6,20
 20041-5-0,CONCEPTUAL,HYPER,8,7.5,20
-20041-7-0,CONCEPTUAL,ANOTHER,11,11.2,20
+20041-7-0,CONCEPTUAL,ANOTHER,11,11.4,20
 20042-5-0,Thor's Hammer,HYPER,10,9.6,20
 20042-7-0,Thor's Hammer,ANOTHER,12,12.5,20
 20043-5-0,Plan 8,HYPER,10,10.0,20
@@ -2591,7 +2591,7 @@ song_id,name,difficulty,level,unofficial_diff,version
 25074-7-0,LIGHTS ft. EVO+,ANOTHER,10,10.2,25
 25075-5-0,SUNLiGHT (IIDX Mix),HYPER,9,9.3,25
 25075-7-0,SUNLiGHT (IIDX Mix),ANOTHER,11,11.8,25
-25076-5-0,REVOLVER,HYPER,8,8.5,25
+25076-5-0,REVOLVER,HYPER,8,9.0,25
 25076-7-0,REVOLVER,ANOTHER,11,11.8,25
 25076-9-0,REVOLVER,LEGGENDARIA,12,12.5,25
 25077-5-0,DropZ-Line-,HYPER,10,10.0,25
@@ -3977,7 +3977,7 @@ song_id,name,difficulty,level,unofficial_diff,version
 32024-7-0,RAVE SYNDROME,ANOTHER,11,11.0,32
 32025-5-0,Satellite Burst,HYPER,10,10.2,32
 32025-7-0,Satellite Burst,ANOTHER,12,12.2,32
-32026-5-0,Secret Rouge,HYPER,8,8.0,32
+32026-5-0,Secret Rouge,HYPER,8,7.5,32
 32026-7-0,Secret Rouge,ANOTHER,10,10.7,32
 32027-5-0,Space In Time,HYPER,9,9.0,32
 32027-7-0,Space In Time,ANOTHER,11,11.4,32
@@ -3994,7 +3994,7 @@ song_id,name,difficulty,level,unofficial_diff,version
 32032-7-0,えだまめカレークッキング,ANOTHER,11,11.0,32
 32033-5-0,オッド♡ラヴィ,HYPER,8,8.5,32
 32033-7-0,オッド♡ラヴィ,ANOTHER,10,10.5,32
-32034-5-0,最強頂戴girl♡,HYPER,8,7.5,32
+32034-5-0,最強頂戴girl♡,HYPER,8,8.0,32
 32034-7-0,最強頂戴girl♡,ANOTHER,10,10.2,32
 32035-5-0,灼熱 Lost Summer Dayz,HYPER,10,9.3,32
 32035-7-0,灼熱 Lost Summer Dayz,ANOTHER,12,11.8,32
@@ -4071,7 +4071,7 @@ song_id,name,difficulty,level,unofficial_diff,version
 32070-7-0,God Mind,ANOTHER,12,12.5,32
 32071-5-0,SμG@R RU$#,HYPER,10,10.2,32
 32071-7-0,SμG@R RU$#,ANOTHER,12,12.7,32
-32072-5-0,弾幕信仰,HYPER,8,8.0,32
+32072-5-0,弾幕信仰,HYPER,8,8.5,32
 32072-7-0,弾幕信仰,ANOTHER,10,10.5,32
 32073-5-0,SUPER HEROINE!!,HYPER,9,9.0,32
 32073-7-0,SUPER HEROINE!!,ANOTHER,11,11.6,32
@@ -4260,7 +4260,7 @@ song_id,name,difficulty,level,unofficial_diff,version
 33059-7-0,REcorrection,ANOTHER,9,9.6,33
 33060-5-0,Hallucination,HYPER,9,9.0,33
 33060-7-0,Hallucination,ANOTHER,11,11.8,33
-33061-5-0,voice of echo.,HYPER,9,9.0,33
+33061-5-0,voice of echo.,HYPER,9,9.3,33
 33061-7-0,voice of echo.,ANOTHER,11,11.4,33
 33062-5-0,クレッシェンド,HYPER,9,9.3,33
 33062-7-0,クレッシェンド,ANOTHER,12,12.3,33
@@ -4340,10 +4340,10 @@ song_id,name,difficulty,level,unofficial_diff,version
 33099-7-0,THUNDERSTRIKE,ANOTHER,12,12.2,33
 33100-5-0,Wizards!,HYPER,8,8.0,33
 33100-7-0,Wizards!,ANOTHER,10,10.0,33
-33101-5-0,Kick The Rainbow,HYPER,9,9.0,33
+33101-5-0,Kick The Rainbow,HYPER,9,8.5,33
 33101-7-0,Kick The Rainbow,ANOTHER,11,11.0,33
 33102-5-0,Gimme a Big Beat(青龍 Remix),HYPER,10,9.6,33
-33102-7-0,Gimme a Big Beat(青龍 Remix),ANOTHER,12,12.1,33
+33102-7-0,Gimme a Big Beat(青龍 Remix),ANOTHER,12,12.2,33
 33103-5-0,Second Heaven(Mamonis Remix),HYPER,8,8.0,33
 33103-7-0,Second Heaven(Mamonis Remix),ANOTHER,11,11.4,33
 33104-5-0,断罪のミメシス,HYPER,10,10.0,33
@@ -4381,7 +4381,7 @@ song_id,name,difficulty,level,unofficial_diff,version
 33120-7-0,Iridescent Memories,ANOTHER,12,12.4,33
 33121-5-0,サタデーナイト☆ギャロップ,HYPER,10,10.5,33
 33121-7-0,サタデーナイト☆ギャロップ,ANOTHER,12,12.5,33
-33122-5-0,夢色ワンダー,HYPER,9,9.0,33
+33122-5-0,夢色ワンダー,HYPER,9,9.3,33
 33122-7-0,夢色ワンダー,ANOTHER,11,11.4,33
 34001-5-0,BENiZAKURA,HYPER,9,9.0,
 34001-7-0,BENiZAKURA,ANOTHER,11,12.0,
@@ -4402,10 +4402,10 @@ song_id,name,difficulty,level,unofficial_diff,version
 34009-7-0,Memorylust,ANOTHER,11,11.6,
 34010-5-0,NOMAD (feat. らっぷびと),HYPER,8,8.0,
 34010-7-0,NOMAD (feat. らっぷびと),ANOTHER,10,10.0,
-34011-5-0,OTOROSHI,HYPER,9,9.0,
+34011-5-0,OTOROSHI,HYPER,9,9.3,
 34011-7-0,OTOROSHI,ANOTHER,12,12.1,
 34012-5-0,PISTOL SWORD,HYPER,9,9.0,
-34012-7-0,PISTOL SWORD,ANOTHER,11,11.0,
+34012-7-0,PISTOL SWORD,ANOTHER,11,11.2,
 34013-5-0,Rise Beyond,HYPER,8,8.0,
 34013-7-0,Rise Beyond,ANOTHER,10,10.2,
 34014-5-0,Samurai Sword,HYPER,8,8.0,
@@ -4471,14 +4471,32 @@ song_id,name,difficulty,level,unofficial_diff,version
 34044-7-0,恋する☆宇宙戦争っ!! (恋する★ハードコアRemix),ANOTHER,12,12.4,
 34045-5-0,Love Destination,HYPER,7,7.0,
 34045-7-0,Love Destination,ANOTHER,9,9.0,
-34046-5-0,HAMSTER,HYPER,9,9.0,
-34046-7-0,HAMSTER,ANOTHER,11,11.0,
+34046-5-0,HAMSTER,HYPER,9,9.3,
+34046-7-0,HAMSTER,ANOTHER,11,11.6,
 34047-5-0,えびばでわったいむ,HYPER,9,9.0,
-34047-7-0,えびばでわったいむ,ANOTHER,11,11.0,
+34047-7-0,えびばでわったいむ,ANOTHER,11,11.4,
 34048-5-0,Vairocana,HYPER,10,10.0,
-34048-7-0,Vairocana,ANOTHER,12,12.0,
+34048-7-0,Vairocana,ANOTHER,12,12.4,
 34049-5-0,露照陀仏,HYPER,10,10.0,
-34049-7-0,露照陀仏,ANOTHER,12,12.0,
+34049-7-0,露照陀仏,ANOTHER,12,12.4,
+34050-5-0,The Echo of UNI,HYPER,8,8.0,
+34050-7-0,The Echo of UNI,ANOTHER,10,10.0,
+34051-5-0,Wide Awake,HYPER,8,8.0,
+34051-7-0,Wide Awake,ANOTHER,10,10.0,
+34052-5-0,BlueNova,HYPER,9,9.0,
+34052-7-0,BlueNova,ANOTHER,11,11.0,
+34053-5-0,WiTH,HYPER,10,10.0,
+34053-7-0,WiTH,ANOTHER,12,12.0,
+34054-5-0,FØURGE CROWN,HYPER,9,9.0,
+34054-7-0,FØURGE CROWN,ANOTHER,11,11.0,
+34055-5-0,Beyond Illusion,HYPER,10,10.0,
+34055-7-0,Beyond Illusion,ANOTHER,12,12.0,
+34056-5-0,Gluttony,HYPER,8,8.0,
+34056-7-0,Gluttony,ANOTHER,10,10.0,
+34057-5-0,Cosmic ERA,HYPER,10,10.0,
+34057-7-0,Cosmic ERA,ANOTHER,12,12.0,
+34058-5-0,After the Storm,HYPER,8,8.0,
+34058-7-0,After the Storm,ANOTHER,10,10.0,
 54001-5-0,ErAseRmoToR maXimUM,HYPER,7,10.0,
 54001-5-1,eRAseRmOToRpHAntOM,HYPER,10,10.2,17
 54001-7-0,eRAseRmOToRpHAntOM,ANOTHER,12,12.2,17
