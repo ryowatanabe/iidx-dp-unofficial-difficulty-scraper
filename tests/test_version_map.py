@@ -20,6 +20,11 @@ class TestVersionMapRegisteredKey(unittest.TestCase):
         self.assertIsInstance(result, (int, float), f'"GOLD" の値が数値でない: {result!r}')
         self.assertEqual(result, 14.0, f'"GOLD" の値が 14.0 でない: {result!r}')
 
+    def test_zin_returns_34(self):
+        """VERSION_MAP.get("ZIN") が 34 (ZINRAI) を返すこと"""
+        from difficulty_scraper.version_map import VERSION_MAP
+        self.assertEqual(VERSION_MAP.get("ZIN"), 34)
+
     def test_registered_keys_return_numeric_values(self):
         """VERSION_MAP の全登録済みキーが数値（int または float）を返すこと"""
         from difficulty_scraper.version_map import VERSION_MAP

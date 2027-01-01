@@ -37,4 +37,5 @@ VERSION_MAP: dict[str, float | None] = {
     "EPO":  31,  # EPOLIS
     "PC":   32,  # Pinky Crush
     "SS":   33,  # Sparkle Shower
+    "ZIN":  34,  # ZINRAI
 }
